@@ -142,13 +142,3 @@ assets/js/validate_thiet_bi.js   không bỏ trống tên, số lượng > 0
 ```
 Menu phải đọc các khóa SESSION: `id_nguoi_dung`, `ho_ten`, `vai_tro` (phần đăng nhập do bạn làm module người dùng set vào SESSION).
 Dùng prepared statement (chống SQL injection) và `htmlspecialchars` (chống XSS).
-
-## 6. Đẩy lên GitHub
-```bash
-git init
-git add .
-git commit -m "Thêm CSDL, menu phải, CRUD thiết bị, validate JS"
-git branch -M main
-git remote add origin <link-repo>
-git push -u origin main
-```
